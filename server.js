@@ -476,7 +476,12 @@ app.get("/api/biteship/test", async (req, res) => {
     }
 });
 
-// Jalankan server
-app.listen(PORT, "0.0.0.0", () => {
-    console.log(`Backend NanasKu berjalan di port ${PORT}`);
-});
+const serverless = require("serverless-http");
+
+if (require.main === module || (!process.env.VERCEL && process.env.NODE_ENV !== "production")) {
+    app.listen(PORT, "0.0.0.0", () => {
+        console.log(`Backend NanasKu berjalan di port ${PORT}`);
+    });
+}
+
+module.exports = serverless(app);
