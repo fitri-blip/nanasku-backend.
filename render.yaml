@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: nanasku-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: "3000"
+      - key: MIDTRANS_SERVER_KEY
+        value: "SB-Mid-server-xfw8DU0ftF1.i8IfU6jrd1_V"
+      - key: MIDTRANS_CLIENT_KEY
+        value: "SB-Mid-client-doLdgMaOfYlKkSrF"
+      - key: MIDTRANS_IS_PRODUCTION
+        value: "false"

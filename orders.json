@@ -1,0 +1,68 @@
+[
+  {
+    "orderId": "NANASKU-20261204-376C53",
+    "total": 50000,
+    "customerName": "FitriaNingsih",
+    "customerEmail": "fitrianingsih010625@gmail.com",
+    "snapToken": "SNAP-TOKEN-1796363382128",
+    "paymentUrl": "https://app.sandbox.midtrans.com/snap/v2/vtweb/SNAP-TOKEN-1796363382128",
+    "paymentStatus": "PENDING",
+    "transactionStatus": "pending",
+    "createdAt": "2026-12-04T05:49:42.130Z"
+  },
+  {
+    "orderId": "NANASKU-20261204-FB36D3",
+    "total": 50000,
+    "customerName": "FitriaNingsih",
+    "customerEmail": "fitrianingsih010625@gmail.com",
+    "snapToken": "SNAP-TOKEN-1796363511935",
+    "paymentUrl": "https://app.sandbox.midtrans.com/snap/v2/vtweb/SNAP-TOKEN-1796363511935",
+    "paymentStatus": "PENDING",
+    "transactionStatus": "pending",
+    "createdAt": "2026-12-04T05:51:51.936Z"
+  },
+  {
+    "orderId": "NANASKU-20261204-FA6AD8",
+    "total": 50000,
+    "customerName": "FitriaNingsih",
+    "customerEmail": "fitrianingsih010625@gmail.com",
+    "snapToken": "SNAP-TOKEN-1796364240910",
+    "paymentUrl": "https://app.sandbox.midtrans.com/snap/v2/vtweb/SNAP-TOKEN-1796364240910",
+    "paymentStatus": "PENDING",
+    "transactionStatus": "pending",
+    "createdAt": "2026-12-04T06:04:00.911Z"
+  },
+  {
+    "orderId": "NANASKU-20261204-C71471",
+    "total": 50000,
+    "customerName": "FitriaNingsih",
+    "customerEmail": "fitrianingsih010625@gmail.com",
+    "snapToken": "73f4a55e-b312-48f0-8281-4435d67a91f4",
+    "paymentUrl": "https://app.sandbox.midtrans.com/snap/v4/redirection/73f4a55e-b312-48f0-8281-4435d67a91f4",
+    "paymentStatus": "PENDING",
+    "transactionStatus": "pending",
+    "createdAt": "2026-12-04T06:10:59.911Z"
+  },
+  {
+    "orderId": "NANASKU-20261204-99DB3C",
+    "total": 50000,
+    "customerName": "FitriaNingsih",
+    "customerEmail": "fitrianingsih010625@gmail.com",
+    "snapToken": "SNAP-TOKEN-1796364714840",
+    "paymentUrl": "https://app.sandbox.midtrans.com/snap/v2/vtweb/SNAP-TOKEN-1796364714840",
+    "paymentStatus": "PENDING",
+    "transactionStatus": "pending",
+    "createdAt": "2026-12-04T06:11:54.842Z"
+  },
+  {
+    "orderId": "NANASKU-20261204-E09BA3",
+    "total": 50000,
+    "customerName": "FitriaNingsih",
+    "customerEmail": "fitrianingsih010625@gmail.com",
+    "snapToken": "4f6e0805-401e-47ca-a78b-783e6b3819ae",
+    "paymentUrl": "https://app.sandbox.midtrans.com/snap/v4/redirection/4f6e0805-401e-47ca-a78b-783e6b3819ae",
+    "paymentStatus": "PENDING",
+    "transactionStatus": "pending",
+    "createdAt": "2026-12-04T06:12:19.434Z"
+  }
+]

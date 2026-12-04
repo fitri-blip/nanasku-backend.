@@ -1,0 +1,41 @@
+[
+  {
+    "id": "prod_1",
+    "product_code": "NANAS-01",
+    "name": "Keripik Nanas Renyah",
+    "category": "Keripik Nanas",
+    "normal_price": 25000,
+    "promo_price": 20000,
+    "stock": 50,
+    "description": "Keripik nanas manis dan renyah dibuat dari nanas pilihan.",
+    "image_url": "",
+    "status": "Aktif",
+    "created_at": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "id": "prod_2",
+    "product_code": "NANAS-02",
+    "name": "Selai Nanas Premium",
+    "category": "Selai Nanas",
+    "normal_price": 30000,
+    "promo_price": 0,
+    "stock": 30,
+    "description": "Selai nanas asli tanpa pengawet, cocok untuk isian roti dan nastar.",
+    "image_url": "",
+    "status": "Aktif",
+    "created_at": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "id": "prod_3",
+    "product_code": "NANAS-03",
+    "name": "Sirup Nanas Segar",
+    "category": "Sirup Nanas",
+    "normal_price": 35000,
+    "promo_price": 30000,
+    "stock": 20,
+    "description": "Sirup sari buah nanas segar yang menyegarkan dahaga.",
+    "image_url": "",
+    "status": "Aktif",
+    "created_at": "2026-12-02T00:00:00.000Z"
+  }
+]
